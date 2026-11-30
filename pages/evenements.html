@@ -1,350 +1,390 @@
 <!doctype html>
 <html lang="fr">
-    <head>
-        <link rel="icon" type="image/png" sizes="32x32" href="../images/icone-espagne.webp" />
-        <meta charset="UTF-8" />
-        <title>MAGAZINE DÉCOUVRIR</title>
-        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-        <style>
-            @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
-        </style>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    </head>
 
-    <body class="bg-gray-100 font-sans">
-        <!-- Header -->
-        <header class="sticky top-0 z-50">
-            <div class="bg-white items-center justify-evenly flex xl:flex-row flex-col p-2">
-                <div class="flex items-center text-center gap-10">
-                    <img class="h-18 w-18 py-1" src="../images/icone-espagne.webp" alt="Icone MAGAZINE DECOUVRIR" />
-                    <h1 class="font-serif text-[#c42847] text-4xl font-bold">MAGAZINE DÉCOUVRIR</h1>
-                </div>
-                <!-- Nav mobile -->
-                <details class="lg:hidden w-full text-center">
-                    <summary class="text-[#c42847] text-2xl font-serif font-bold">Menu</summary>
-                    <nav class="flex flex-col text-start mb-5 text-lg font-bold">
-                        <a
-                            class="hover:scale-103 text-[#c42847] hover:underline shadow-md font-serif transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
-                            href="../index.html"
-                            >Accueil</a
-                        >
-                        <a
-                            class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                            href="gallerie.html"
-                            >Gallerie</a
-                        >
-                        <a
-                            class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                            href="histoire.html"
-                            >Histoire</a
-                        >
-                        <a
-                            class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                            href="ressources.html"
-                            >Ressources</a
-                        >
-                        <a
-                            class="hover:scale-103 underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                            href="evenements.html"
-                            >Événements</a
-                        >
-                        <button
-                            class="hover:scale-103 hover:underline text-[#c42847] px-4 p-2 text-start rounded-xl border border-gray-100 shadow-md font-serif my-auto transition duration-300"
-                            type="button"
-                            commandfor="a-propos"
-                            command="show-modal">
-                            À propos
-                        </button>
-                    </nav>
-                </details>
+<head>
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/icone-espagne.webp" />
+    <meta charset="UTF-8" />
+    <title>MAGAZINE DÉCOUVRIR</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
 
-                <!-- Nav ordinateur -->
-
-                <nav
-                    class="hidden lg:flex mt-10 lg:mt-0 lg:items-center justify-evenly items-stretch gap-2 text-lg font-bold">
-                    <a
-                        class="hover:scale-103 hover:text-[#E193A3] text-[#c42847] hover:underline shadow-md font-serif transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
-                        href="../index.html"
-                        >Accueil</a
-                    >
-                    <a
-                        class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                        href="gallerie.html"
-                        >Gallerie</a
-                    >
-                    <a
-                        class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                        href="histoire.html"
-                        >Histoire</a
-                    >
-                    <a
-                        class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                        href="ressources.html"
-                        >Ressources</a
-                    >
-                    <a
-                        class="hover:scale-103 hover:text-[#E193A3] underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                        href="evenements.html"
-                        >Événements</a
-                    >
+<body class="bg-gray-100 font-sans">
+    <!-- Header -->
+    <header class="sticky top-0 z-50">
+        <div class="bg-white items-center justify-evenly flex xl:flex-row flex-col p-2">
+            <div class="flex items-center text-center gap-10">
+                <img class="h-18 w-18 py-1" src="../images/icone-espagne.webp" alt="Icone MAGAZINE DECOUVRIR" />
+                <h1 class="font-serif text-[#c42847] text-4xl font-bold">MAGAZINE DÉCOUVRIR</h1>
+            </div>
+            <!-- Nav mobile -->
+            <details class="lg:hidden w-full text-center">
+                <summary class="text-[#c42847] text-2xl font-serif font-bold">Menu</summary>
+                <nav class="flex flex-col text-start mb-5 text-lg font-bold">
+                    <a class="hover:scale-103 text-[#c42847] hover:underline shadow-md font-serif transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
+                        href="../index.html">Accueil</a>
+                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                        href="gallerie.html">Gallerie</a>
+                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                        href="histoire.html">Histoire</a>
+                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                        href="ressources.html">Ressources</a>
+                    <a class="hover:scale-103 underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                        href="evenements.html">Événements</a>
                     <button
-                        class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-serif my-auto transition duration-300"
-                        type="button"
-                        commandfor="a-propos"
-                        command="show-modal">
+                        class="hover:scale-103 hover:underline text-[#c42847] px-4 p-2 text-start rounded-xl border border-gray-100 shadow-md font-serif my-auto transition duration-300"
+                        type="button" commandfor="a-propos" command="show-modal">
                         À propos
                     </button>
                 </nav>
-            </div>
+            </details>
 
-            <div
-                class="hidden sm:flex bg-white mt-1 p-3 border-1 border-[#c42847] w-60 rounded-lg mx-auto text-gray-600 justify-center">
-                <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
-                    <li class="inline-flex items-center">
-                        <a
-                            href="../index.html"
-                            class="inline-flex text-[#c42847] items-center text-sm text-body hover:text-fg-brand">
-                            Accueil
-                        </a>
-                    </li>
-                    <li aria-current="page">
-                        <div class="flex items-center space-x-1.5">
-                            <svg
-                                class="w-3.5 h-3.5 rtl:rotate-180 text-body"
-                                aria-hidden="true"
-                                xmlns="http://www.w3.org/2000/svg"
-                                width="24"
-                                height="24"
-                                fill="none"
-                                viewBox="0 0 24 24">
-                                <path
-                                    stroke="currentColor"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                    stroke-width="2"
-                                    d="m9 5 7 7-7 7" />
-                            </svg>
-                            <span class="inline-flex items-center text-sm text-body-subtle">Événements</span>
-                        </div>
-                    </li>
-                </ol>
-            </div>
-        </header>
+            <!-- Nav ordinateur -->
 
-        <!-- A propos -->
-
-        <dialog
-            class="rounded-lg mx-auto my-auto w-3/4 md:w-1/2 md:h-4/6 p-6"
-            id="a-propos"
-            aria-labelledby="titre-a-propos">
-            <div class="relative">
-                <h2 class="sm:text-center text-[#c42847] text-2xl md:text-5xl mb-5 font-serif" id="titre-a-propos">
+            <nav
+                class="hidden lg:flex mt-10 lg:mt-0 lg:items-center justify-evenly items-stretch gap-2 text-lg font-bold">
+                <a class="hover:scale-103 hover:text-[#E193A3] text-[#c42847] hover:underline shadow-md font-serif transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
+                    href="../index.html">Accueil</a>
+                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                    href="gallerie.html">Gallerie</a>
+                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                    href="histoire.html">Histoire</a>
+                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                    href="ressources.html">Ressources</a>
+                <a class="hover:scale-103 hover:text-[#E193A3] underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                    href="evenements.html">Événements</a>
+                <button
+                    class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-serif my-auto transition duration-300"
+                    type="button" commandfor="a-propos" command="show-modal">
                     À propos
-                </h2>
-                <hr class="mb-5 text-[#c42847]" />
-                <form class="text-end absolute top-0 right-0" method="dialog">
-                    <button
-                        class="text-[#c42847] font-serif hover:scale-104 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
-                        type="submit">
-                        Fermer
-                    </button>
-                </form>
-            </div>
-            <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
-                <div class="border-4 rounded-lg border-gray-200 mx-auto">
-                    <img
-                        class="w-100 h-100 mb:0 rounded-lg object-cover"
-                        src="../images/romanlegoat.jpg"
-                        alt="Portrait de Roman" />
-                    <p class="text-center p-4 text-xl text-gray-600">Roman Guertin</p>
-                    <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
-                        <a href="mailto:romanguertin@gmail.com">Envoyer un courriel</a>
-                    </p>
-                </div>
-                <div class="border-4 rounded-lg mx-auto border-gray-200">
-                    <img
-                        class="w-100 h-100 rounded-lg mb-0 object-cover"
-                        src="../images/Dilane.jfif"
-                        alt="Portrait de Dilane" />
-                    <p class="text-center text-xl p-4 text-gray-600">Dilane Pokam</p>
-                    <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
-                        <a href="mailto:pokamdilane16@gmail.com">Envoyer un courriel</a>
-                    </p>
-                </div>
-            </div>
-            <div>
-                <p class="border border-gray-200 rounded-xl p-1 mt-5 m-2 text-[#c42847]">Réalisé le 4 décembre, 2026</p>
-                <p class="border border-gray-200 rounded-xl p-1 m-2 text-[#c42847]">
-                    Cégep de Saint-Jean-sur-Richelieu
+                </button>
+            </nav>
+        </div>
+
+        <div
+            class="hidden sm:flex bg-white mt-1 p-3 border-1 m-3 border-[#c42847] w-60 rounded-lg mx-auto text-gray-600 justify-center">
+            <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
+                <li class="inline-flex items-center">
+                    <a href="../index.html"
+                        class="inline-flex text-[#c42847] items-center text-sm text-body hover:text-fg-brand">
+                        Accueil
+                    </a>
+                </li>
+                <li aria-current="page">
+                    <div class="flex items-center space-x-1.5">
+                        <svg class="w-3.5 h-3.5 rtl:rotate-180 text-body" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="m9 5 7 7-7 7" />
+                        </svg>
+                        <span class="inline-flex items-center text-sm text-body-subtle">Événements</span>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </header>
+
+    <!-- A propos -->
+
+    <dialog class="rounded-lg mx-auto my-auto w-3/4 md:w-1/2 md:h-4/6 p-6" id="a-propos"
+        aria-labelledby="titre-a-propos">
+        <div class="relative">
+            <h2 class="sm:text-center text-[#c42847] text-2xl md:text-5xl mb-5 font-serif" id="titre-a-propos">
+                À propos
+            </h2>
+            <hr class="mb-5 text-[#c42847]" />
+            <form class="text-end absolute top-0 right-0" method="dialog">
+                <button
+                    class="text-[#c42847] font-serif hover:scale-104 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
+                    type="submit">
+                    Fermer
+                </button>
+            </form>
+        </div>
+        <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
+            <div class="border-4 rounded-lg border-gray-200 mx-auto">
+                <img class="w-100 h-100 mb:0 rounded-lg object-cover" src="../images/romanlegoat.jpg"
+                    alt="Portrait de Roman" />
+                <p class="text-center p-4 text-xl text-gray-600">Roman Guertin</p>
+                <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
+                    <a href="mailto:romanguertin@gmail.com">Envoyer un courriel</a>
                 </p>
             </div>
-        </dialog>
-
-        <!-- Main -->
-        <main id="top">
-            <section class="relative items-center overflow-hidden flex justify-center">
-                <img
-                    class="border-1 border-[#c42847] relative rounded-b-none sm:h-[400px] m-4 mb-0 lg:h-[600px] w-95/100 rounded-4xl transition duration-600 object-cover"
-                    src="../images/festival-espagne.webp"
-                    alt="Vue d'une ville espagnole" />
-                <div class="absolute text-5xl md:text-6xl my-auto lg:text-8xl text-white font-bold font-serif">
-                    Événements
-                </div>
-            </section>
-            <section class="bg-white border-t-2 border-[#c42847] py-10">
-                <p class="text-4xl font-serif text-[#c42847] text-center p-4">Un pays en vie!</p>
-                <p class="text-center font-serif text-xl text-gray-600">Découvrez la fête, les nouvelles</p>
-                <p class="text-center mt-2 text-gray-600">
-                    Apprenez-en sur les différents événements de l'Espagne, et les nouvelles les plus récentes
+            <div class="border-4 rounded-lg mx-auto border-gray-200">
+                <img class="w-100 h-100 rounded-lg mb-0 object-cover" src="../images/Dilane.jfif"
+                    alt="Portrait de Dilane" />
+                <p class="text-center text-xl p-4 text-gray-600">Dilane Pokam</p>
+                <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
+                    <a href="mailto:pokamdilane16@gmail.com">Envoyer un courriel</a>
                 </p>
-            </section>
-
-            <!--Section-->
-
-            <section class="flex justify-center py-4">
-                <div class="w-95/100 grid-cols-1 grid">
-                    <!-- La Tomatina -->
-
-                    <article
-                        class="hover:scale-101 border-2 border-gray-200 min-h-100 h-auto flex flex-col md:flex-row justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
-                        <div class="md:w-50/100">
-                            <img
-                                class="h-full w-full object-cover"
-                                src="../images/tomatina.jpg"
-                                alt="Une foule se lançant des tomates pour la Tomatina" />
-                        </div>
-                        <div class="md:w-1/2 m-4">
-                            <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-serif text-[#c42847]">
-                                La Tomatina
-                            </h2>
-                            <div class="flex items-stretch">
-                                <p class="text-gray-600 p-1 w-full">
-                                    La Tomatina est une fête traditionnelle organisée chaque année dans la ville de
-                                    Buñol, près de Valence. Cet événement, qui attire des milliers de visiteurs, est
-                                    devenu l'une des célébrations les plus connues d'Espagne.
-                                    <br /><br />
-                                    Cet événement est particulièrement connu pour sa gigantesque bataille de tomates,
-                                    durant laquelle des milliers de participants se rassemblent dans les rues pour
-                                    participer à cette activité amusante. Les participants se lancent des tomates dans
-                                    une ambiance festive et remplie d'énergie.
-                                    <br /><br />
-                                    Cette célébration attire des visiteurs du monde entier et offre une expérience
-                                    unique. Elle permet également de découvrir une partie importante de la culture
-                                    espagnole et de profiter de l'ambiance chaleureuse de la région.
-                                    <br /><br />
-                                    <span class="underline">Regardez ci-dessous un extrait de la Tomatina !</span>
-                                </p>
-                            </div>
-                        </div>
-                    </article>
-                    <!-- Vidéo de la Tomatina -->
-                    <article class="border-2 bg-white border-gray-200 rounded-xl">
-                        <div
-                            class="m-2 mb-5 max-w-[1120px] aspect-video mx-auto rounded-xl overflow-hidden border-2 border-gray-200">
-                            <iframe
-                                class="w-full h-full"
-                                src="https://www.youtube.com/embed/U_6NRddULq4?si=rpTO3k85esQXXnQb"
-                                title="La Tomatina en action"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>
-                        </div>
-                    </article>
-
-                    <!-- Las Fallas -->
-
-                    <article
-                        class="hover:scale-101 border-2 border-gray-200 min-h-100 lg:max-h-[250px] h-auto shadow-xl flex flex-col md:flex-row-reverse justify-center transition duration-400 rounded-lg bg-white m-3 overflow-hidden">
-                        <div class="md:w-48/100">
-                            <img
-                                class="h-full w-full object-cover"
-                                src="../images/evenements2.jpg"
-                                alt="Sculptures artistiques pour Las Fallas" />
-                        </div>
-                        <div class="md:w-1/2 m-4">
-                            <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-serif text-[#c42847]">
-                                Las Fallas
-                            </h2>
-                            <div class="flex items-stretch">
-                                <p class="text-gray-600 p-1 left w-full">
-                                    Las Fallas est un festival spectaculaire célébré chaque année dans la ville de
-                                    Valence, située sur la côte est de l'Espagne. Cette fête traditionnelle rassemble
-                                    des milliers de visiteurs venus découvrir les nombreuses activités organisées dans
-                                    les rues de la ville.
-                                    <br /><br />
-                                    L'événement est reconnu pour ses immenses sculptures artistiques, appelées fallas,
-                                    qui représentent souvent des personnages, des situations humoristiques et des
-                                    événements de la société. Ces créations sont réalisées avec beaucoup de précision et
-                                    demandent plusieurs mois de préparation.
-                                    <br /><br />
-                                    Le festival se termine traditionnellement par la Cremà, un événement durant lequel
-                                    les sculptures sont brûlées. Cette tradition symbolise la fin des festivités et le
-                                    début d'un nouveau cycle de célébrations.
-                                </p>
-                            </div>
-                        </div>
-                    </article>
-                    <article
-                        class="border-2 border-gray-200 max-h-100 h-auto shadow-xl flex flex-col md:flex-row-reverse mx-auto w-8/10 rounded-lg mt-0 m-5 overflow-hidden">
-                        <img
-                            class="h-full w-full object-cover"
-                            src="../images/lasfallas.jpg"
-                            alt="Module artistique pour Las Fallas" />
-                    </article>
-
-                    <!-- La Feria de Abril -->
-
-                    <article
-                        class="hover:scale-101 border-2 border-gray-200 min-h-100 h-auto flex flex-col md:flex-row justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
-                        <div class="md:w-50/100">
-                            <img
-                                class="h-full w-full max-h-[250px] md:max-h-100 object-cover"
-                                src="../images/feriadeabril.jpg"
-                                alt="Un marché pour La Feria de Abril" />
-                        </div>
-                        <div class="md:w-1/2 m-4">
-                            <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-serif text-[#c42847]">
-                                La Feria de Abril
-                            </h2>
-                            <div class="flex items-stretch">
-                                <p class="text-gray-600 p-1 w-full">
-                                    La Feria de Abril est une grande fête populaire organisée chaque année à Séville,
-                                    dans la région de l'Andalousie, au sud de l'Espagne. Cette célébration attire de
-                                    nombreux habitants et touristes qui souhaitent découvrir les traditions de cette
-                                    région.
-                                    <br /><br />
-                                    Pendant plusieurs jours, la ville s'anime grâce aux spectacles de musique, aux
-                                    danses flamenco et aux costumes traditionnels colorés. Les femmes portent notamment
-                                    des robes flamencas, souvent décorées de motifs et de volants.
-                                    <br /><br />
-                                    La Feria de Abril est une excellente occasion de découvrir le patrimoine culturel de
-                                    l'Andalousie et de vivre une expérience typiquement espagnole.
-                                </p>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="bg-white border-t-2 border-[#c42847] py-10">
-                <p class="text-3xl sm:text-5xl lg:text-6xl font-serif text-[#c42847] text-center p-4">Les articles</p>
-                <p class="text-center font-serif text-xl text-gray-600">Les nouvelles de la</p>
-                <p class="text-center mt-2 text-gray-600">
-                    Apprenez-en sur les différents événements de l'Espagne, et les nouvelles les plus récentes
-                </p>
-            </section>
-            <a
-                class="hover:scale-103 fixed right-0 bottom-5 text-center pr-15 rounded-r-none hover:text-[#E193A3] hover:border-[#E193A3] transition duration-300 p-2 border-2 bg-[#c42847] text-white rounded-lg"
-                href="#top"
-                >Retourner en haut <span class="inline-block animate-bounce">↑</span></a
-            >
-        </main>
-        <footer class="bottom-0 flex items-center justify-center gap-10 p-5 w-full text-[#c42847] bg-white">
-            <div>
-                <h1 class="text-xl font-bold">Magasine&nbsp;Découvrir</h1>
-                <h1>Tout droits réservés 2026 &copy;</h1>
             </div>
-        </footer>
-    </body>
+        </div>
+        <div>
+            <p class="border border-gray-200 rounded-xl p-1 mt-5 m-2 text-[#c42847]">Réalisé le 4 décembre, 2026</p>
+            <p class="border border-gray-200 rounded-xl p-1 m-2 text-[#c42847]">
+                Cégep de Saint-Jean-sur-Richelieu
+            </p>
+        </div>
+    </dialog>
+
+    <!-- Main -->
+    <main id="top">
+        <section class="relative items-center overflow-hidden flex justify-center">
+            <img class="border-1 border-[#c42847] relative w-full rounded-b-none sm:h-[400px] lg:h-[600px] w-95/100 transition duration-600 object-cover"
+                src="../images/festival-espagne.webp" alt="Vue d'une ville espagnole" />
+            <div class="absolute inset-0 bg-black/40"></div>
+            <div class="absolute  text-5xl md:text-6xl my-auto lg:text-8xl text-white font-bold font-serif">
+                Événements
+            </div>
+        </section>
+        <section class="bg-white border-t-2 border-[#c42847] py-10">
+            <p class="text-4xl font-serif text-[#c42847] text-center p-4">Un pays en vie!</p>
+            <p class="text-center font-serif text-xl text-gray-600">Découvrez la fête, les nouvelles</p>
+            <p class="text-center mt-2 text-gray-600">
+                Apprenez-en sur les différents événements de l'Espagne, et les nouvelles les plus récentes
+            </p>
+        </section>
+
+        <!--Section-->
+
+        <section class="flex justify-center py-4">
+            <div class="w-95/100 grid-cols-1 grid">
+                <!-- La Tomatina -->
+
+                <article
+                    class="hover:scale-101 border-2 border-gray-200 min-h-100 h-auto flex flex-col md:flex-row justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
+                    <div class="md:w-50/100">
+                        <img class="h-full w-full object-cover" src="../images/tomatina.jpg"
+                            alt="Une foule se lançant des tomates pour la Tomatina" />
+                    </div>
+                    <div class="md:w-1/2 m-4">
+                        <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-serif text-[#c42847]">
+                            La Tomatina
+                        </h2>
+                        <div class="flex items-stretch">
+                            <p class="text-gray-600 p-1 w-full">
+                                La Tomatina est une fête traditionnelle organisée chaque année dans la ville de
+                                Buñol, près de Valence. Cet événement, qui attire des milliers de visiteurs, est
+                                devenu l'une des célébrations les plus connues d'Espagne.
+                                <br /><br />
+                                Cet événement est particulièrement connu pour sa gigantesque bataille de tomates,
+                                durant laquelle des milliers de participants se rassemblent dans les rues pour
+                                participer à cette activité amusante. Les participants se lancent des tomates dans
+                                une ambiance festive et remplie d'énergie.
+                                <br /><br />
+                                Cette célébration attire des visiteurs du monde entier et offre une expérience
+                                unique. Elle permet également de découvrir une partie importante de la culture
+                                espagnole et de profiter de l'ambiance chaleureuse de la région.
+                                <br /><br />
+                                <span class="underline">Regardez ci-dessous un extrait de la Tomatina !</span>
+                            </p>
+                        </div>
+                    </div>
+                </article>
+                <!-- Vidéo de la Tomatina -->
+                <article class="border-2 bg-white border-gray-200 rounded-xl">
+                    <div
+                        class="m-2 mb-5 max-w-[1120px] aspect-video mx-auto rounded-xl overflow-hidden border-2 border-gray-200">
+                        <iframe class="w-full h-full"
+                            src="https://www.youtube.com/embed/U_6NRddULq4?si=rpTO3k85esQXXnQb"
+                            title="La Tomatina en action"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                    </div>
+                </article>
+
+                <!-- Las Fallas -->
+
+                <article
+                    class="hover:scale-101 border-2 border-gray-200 min-h-100 lg:max-h-[250px] h-auto shadow-xl flex flex-col md:flex-row-reverse justify-center transition duration-400 rounded-lg bg-white m-3 overflow-hidden">
+                    <div class="md:w-48/100">
+                        <img class="h-full w-full object-cover" src="../images/evenements2.jpg"
+                            alt="Sculptures artistiques pour Las Fallas" />
+                    </div>
+                    <div class="md:w-1/2 m-4">
+                        <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-serif text-[#c42847]">
+                            Las Fallas
+                        </h2>
+                        <div class="flex items-stretch">
+                            <p class="text-gray-600 p-1 left w-full">
+                                Las Fallas est un festival spectaculaire célébré chaque année dans la ville de
+                                Valence, située sur la côte est de l'Espagne. Cette fête traditionnelle rassemble
+                                des milliers de visiteurs venus découvrir les nombreuses activités organisées dans
+                                les rues de la ville.
+                                <br /><br />
+                                L'événement est reconnu pour ses immenses sculptures artistiques, appelées fallas,
+                                qui représentent souvent des personnages, des situations humoristiques et des
+                                événements de la société. Ces créations sont réalisées avec beaucoup de précision et
+                                demandent plusieurs mois de préparation.
+                                <br /><br />
+                                Le festival se termine traditionnellement par la Cremà, un événement durant lequel
+                                les sculptures sont brûlées. Cette tradition symbolise la fin des festivités et le
+                                début d'un nouveau cycle de célébrations.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- La Feria de Abril -->
+
+                <article
+                    class="hover:scale-101 border-2 border-gray-200 min-h-100 h-auto flex flex-col md:flex-row justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
+                    <div class="md:w-50/100">
+                        <img class="h-full w-full max-h-[250px] md:max-h-100 object-cover"
+                            src="../images/feriadeabril.jpg" alt="Un marché pour La Feria de Abril" />
+                    </div>
+                    <div class="md:w-1/2 m-4">
+                        <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-serif text-[#c42847]">
+                            La Feria de Abril
+                        </h2>
+                        <div class="flex items-stretch">
+                            <p class="text-gray-600 p-1 w-full">
+                                La Feria de Abril est une grande fête populaire organisée chaque année à Séville,
+                                dans la région de l'Andalousie, au sud de l'Espagne. Cette célébration attire de
+                                nombreux habitants et touristes qui souhaitent découvrir les traditions de cette
+                                région.
+                                <br /><br />
+                                Pendant plusieurs jours, la ville s'anime grâce aux spectacles de musique, aux
+                                danses flamenco et aux costumes traditionnels colorés. Les femmes portent notamment
+                                des robes flamencas, souvent décorées de motifs et de volants.
+                                <br /><br />
+                                La Feria de Abril est une excellente occasion de découvrir le patrimoine culturel de
+                                l'Andalousie et de vivre une expérience typiquement espagnole.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="bg-white border-t-2 border-[#c42847] py-10">
+            <p class="text-3xl sm:text-5xl lg:text-6xl font-serif text-[#c42847] text-center p-4">Les articles</p>
+            <p class="text-center font-serif text-xl text-gray-600">Les nouvelles de l'Espagne</p>
+            <p class="text-center mt-2 text-gray-600">
+                Apprenez-en sur les différents événements de l'Espagne, et les nouvelles les plus récentes
+            </p>
+        </section>
+        <section class="flex justify-center py-4">
+            <div class="w-90/100 grid-cols-1 md:grid-cols-2 grid">
+                <article
+                    class="hover:scale-101 border-2 border-gray-200 min-h-100 h-auto flex flex-col justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
+                    <img class="h-full w-full max-h-[250px] md:max-h-100 object-cover"
+                        src="../images/mexico.avif" alt="Un marché pour La Feria de Abril" />
+                    <div class="m-4">
+                        <h2 class="text-2xl lg:text-4xl text-left font-serif text-[#c42847]">
+                            Le cinéma indigène arrive sur le Zócalo à Mexico
+
+
+                        </h2>
+                        <div class="flex items-stretch">
+                            <p class="text-gray-600 p-1 w-full">
+                                <br><br>
+                                Neuf productions d'une nouvelle génération de cinéastes zapotèques et tsotsil, entre
+                                autres, sont présentées lors de la troisième édition du Festival du film autochtone et
+                                afro-descendant.
+                                <br><br><br>
+                                Yovegami Ascona, cinéaste de 37 ans originaire d'Oaxaca, se souvient qu'il y a seize
+                                ans, à ses débuts dans le monde de l'audiovisuel, certains festivals ou sections
+                                spécialisées reléguaient le cinéma autochtone au rang de « cinéma mineur ». Il se
+                                rappelle même que les productions des années 1980 et 1990 étaient qualifiées de « vidéo
+                                autochtone » et leurs créateurs de « vidéastes ». Selon son expérience, le cinéma puise
+                                sa source dans ce qui est à portée de main : la communauté, la terre, la famille et les
+                                histoires qui font écho à sa propre vie. Cependant, il affirme que, quel que soit le
+                                support (analogique, numérique ou vidéo), le langage employé a toujours été « pleinement
+                                cinématographique ».
+                                <br><br>
+                                Le réalisateur, qui après cinq années de travail acharné sort Boca Vieja – son premier
+                                long métrage –, estime que ces dernières années, une nouvelle génération de cinéastes
+                                autochtones a ouvert la voie et s'est imposée grâce à de nombreux films. « Cet essor
+                                enrichit considérablement le cinéma mexicain en diversifiant les histoires, les récits
+                                et les perspectives », a-t-il expliqué à ce journal. Ainsi, des histoires comme le
+                                portrait de la vie quotidienne dans une communauté de pêcheurs et d'agriculteurs sur la
+                                côte d'Oaxaca, dans la région des Bajos de Coyula, ou la découverte par une jeune femme
+                                de la poésie zapotèque et de la vie communautaire comme outils de guérison et
+                                d'affirmation de son identité, cherchent à toucher un public plus large lors du Festival
+                                du film autochtone et afro-descendant, qui présente sa troisième édition.
+                                <br><br>
+                                L'événement se déroulera les 21 et 22 novembre, respectivement sur le Zócalo de Mexico
+                                et à la Cineteca Nacional Chapultepec . Le ministère de la Culture, l'un des organismes
+                                promoteurs, a pour objectif de créer des espaces de rencontre entre les cinéastes et le
+                                public et de favoriser le dialogue interculturel. La troisième édition de ce festival ,
+                                également organisée par l' Institut mexicain du film (IMCINE) , présente neuf histoires
+                                issues de communautés du Mexique et d'Amérique centrale. Les cinéastes ont bénéficié de
+                                formations et d'un soutien financier à différentes étapes de leurs projets grâce au
+                                programme ECAMC ( Stimulation for Audiovisual Creation for Indigenous and Afrodescendant
+                                Filmmakers of Mexico and Central America ).
+                                <br><br>
+                                <a class="underline text-[#c42847]" href="https://elpais.com/mexico/2026-11-21/el-cine-indigena-al-zocalo-capitalino.html">Lire la suite</a>
+                            </p>
+                            
+                        </div>
+                    </div>
+                </article>
+                <article
+                    class="hover:scale-101 border-2 border-gray-200 min-h-100 h-auto flex flex-col justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
+                    <img class="h-full w-full max-h-[250px] md:max-h-100 object-cover"
+                        src="../images/3PQLDBQUMREYDFARIJ7PBTMHFE.avif" alt="Un marché pour La Feria de Abril" />
+                    <div class="m-4">
+                        <h2 class="text-2xl lg:text-4xl text-left font-serif text-[#c42847]">
+                            Le Festival du film du Caire fête ses 50 ans : une compétition aux moyens limités, mais
+                            pleine d’âme.
+
+                        </h2>
+                        <div class="flex items-stretch">
+                            <p class="text-gray-600 p-1 w-full">
+                                La capitale égyptienne a été considérée pendant des décennies comme le Hollywood de
+                                l'Orient et peine aujourd'hui à maintenir son prestige, confrontée à la censure et à
+                                l'émergence de nouveaux événements comme celui qui s'est déroulé en Arabie saoudite.
+                                <br><br><br>
+                                En 1976, au Caire et au Caire, l'acteur et scénariste américain Sylvester Stallone était
+                                à l'aube de deux histoires cinématographiques mémorables. À cette époque, Stallone était
+                                encore un inconnu, peinant à faire adapter son scénario de Rocky au cinéma, film qui
+                                sortit finalement en fin d'année. Parallèlement, en Égypte, l'écrivain et critique Kamal
+                                al Mallakh finalisait l'un des projets les plus importants de sa vie : un festival
+                                international de cinéma.
+                                <br><br>
+                                Un demi-siècle plus tard, les deux histoires se sont rejointes le 11 novembre lors de la
+                                soirée d'ouverture du 47e Festival international du film du Caire (CIFF) . Le film
+                                choisi pour commémorer ces deux 50e anniversaires était « I Am Rocky » , un film
+                                retraçant le parcours des deux inconnus qui ont inspiré Balboa : le boxeur qui en est la
+                                vedette et le scénariste et acteur qui l'a créé et lui a donné vie. Un récit de
+                                dépassement de l'adversité, dont le message de créativité, de persévérance et de
+                                réussite a également trouvé un écho favorable auprès du festival.
+                                <br><br>
+                                Cinquante ans après leurs débuts respectifs, Rocky est devenu l'une des sagas les plus
+                                célèbres et les plus lucratives d'Hollywood. Parallèlement, le Festival international du
+                                film de Copenhague (CIFF) s'est imposé comme l'un des plus anciens festivals de cinéma
+                                du monde arabe et d'Afrique, et le seul à figurer sur la liste des 17 festivals les plus
+                                prestigieux au monde , établie par la Fédération internationale des associations de
+                                producteurs de films (FIAPF), une liste qui comprend également Cannes, Berlin et Venise.
+                                <br><br>
+                                « Je viens du monde du cinéma, et pour moi, le festival est comme un film. Un film avec
+                                son scénario, sa raison d'être, ses décors et ses couleurs, avec ses stars et ses
+                                réalisateurs. Je me dois donc de créer un bon film, et je souhaite qu'il soit un succès
+                                », explique Hussein Fahmy, star du cinéma arabe et président du CIFF, depuis une pièce
+                                attenante au théâtre de plein air de l'Opéra du Caire, lieu principal du festival.
+                                <br><br>
+                                <a class="underline text-[#c42847]" href="https://elpais.com/planeta-futuro/2026-11-24/el-festival-de-cine-de-el-cairo-cumple-50-anos-un-certamen-con-pocos-recursos-pero-con-alma.html">Lire la suite</a>
+                            </p>
+                            
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <a class="hover:scale-103 fixed right-0 bottom-5 text-center pr-15 rounded-r-none hover:text-[#E193A3] hover:border-[#E193A3] transition duration-300 p-2 border-2 bg-[#c42847] text-white rounded-lg"
+            href="#top">Retourner en haut <span class="inline-block animate-bounce">↑</span></a>
+    </main>
+    <footer class="bottom-0 flex items-center justify-center gap-10 p-5 w-full text-[#c42847] bg-white">
+        <div>
+            <h1 class="text-xl font-bold">Magasine&nbsp;Découvrir</h1>
+            <h1>Tout droits réservés 2026 &copy;</h1>
+        </div>
+    </footer>
+</body>
+
 </html>
