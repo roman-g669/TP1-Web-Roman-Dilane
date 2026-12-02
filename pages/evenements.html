@@ -6,9 +6,15 @@
     <meta charset="UTF-8" />
     <title>MAGAZINE DÉCOUVRIR</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <style>
-        @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <style type="text/tailwindcss">
+        @theme {
+        --font-playfairdisplay: "Playfair Display", sans-serif;
+    }
+</style>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 </head>
 
@@ -18,24 +24,24 @@
         <div class="bg-white items-center justify-evenly flex xl:flex-row flex-col p-2">
             <div class="flex items-center text-center gap-10">
                 <img class="h-18 w-18 py-1" src="../images/icone-espagne.webp" alt="Icone MAGAZINE DECOUVRIR" />
-                <h1 class="font-serif text-[#c42847] text-4xl font-bold">MAGAZINE DÉCOUVRIR</h1>
+                <h1 class="font-playfairdisplay text-[#c42847] text-4xl font-bold">MAGAZINE DÉCOUVRIR</h1>
             </div>
             <!-- Nav mobile -->
             <details class="lg:hidden w-full text-center">
-                <summary class="text-[#c42847] text-2xl font-serif font-bold">Menu</summary>
+                <summary class="text-[#c42847] text-2xl font-playfairdisplay font-bold">Menu</summary>
                 <nav class="flex flex-col text-start mb-5 text-lg font-bold">
-                    <a class="hover:scale-103 text-[#c42847] hover:underline shadow-md font-serif transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
+                    <a class="hover:scale-103 text-[#c42847] hover:underline shadow-md font-playfairdisplay transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
                         href="../index.html">Accueil</a>
-                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                        href="gallerie.html">Gallerie</a>
-                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                        href="galerie.html">galerie</a>
+                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
                         href="histoire.html">Histoire</a>
-                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
                         href="ressources.html">Ressources</a>
-                    <a class="hover:scale-103 underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                    <a class="hover:scale-103 underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
                         href="evenements.html">Événements</a>
                     <button
-                        class="hover:scale-103 hover:underline text-[#c42847] px-4 p-2 text-start rounded-xl border border-gray-100 shadow-md font-serif my-auto transition duration-300"
+                        class="hover:scale-103 hover:underline text-[#c42847] px-4 p-2 text-start rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
                         type="button" commandfor="a-propos" command="show-modal">
                         À propos
                     </button>
@@ -46,18 +52,18 @@
 
             <nav
                 class="hidden lg:flex mt-10 lg:mt-0 lg:items-center justify-evenly items-stretch gap-2 text-lg font-bold">
-                <a class="hover:scale-103 hover:text-[#E193A3] text-[#c42847] hover:underline shadow-md font-serif transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
+                <a class="hover:scale-103 hover:text-[#E193A3] text-[#c42847] hover:underline shadow-md font-playfairdisplay transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
                     href="../index.html">Accueil</a>
-                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                    href="gallerie.html">Gallerie</a>
-                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                    href="galerie.html">galerie</a>
+                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
                     href="histoire.html">Histoire</a>
-                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
                     href="ressources.html">Ressources</a>
-                <a class="hover:scale-103 hover:text-[#E193A3] underline text-[#c42847] shadow-md font-serif px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                <a class="hover:scale-103 hover:text-[#E193A3] underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
                     href="evenements.html">Événements</a>
                 <button
-                    class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-serif my-auto transition duration-300"
+                    class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
                     type="button" commandfor="a-propos" command="show-modal">
                     À propos
                 </button>
@@ -92,13 +98,13 @@
     <dialog class="rounded-lg mx-auto my-auto w-3/4 md:w-1/2 md:h-4/6 p-6" id="a-propos"
         aria-labelledby="titre-a-propos">
         <div class="relative">
-            <h2 class="sm:text-center text-[#c42847] text-2xl md:text-5xl mb-5 font-serif" id="titre-a-propos">
+            <h2 class="sm:text-center text-[#c42847] text-2xl md:text-5xl mb-5 font-playfairdisplay" id="titre-a-propos">
                 À propos
             </h2>
             <hr class="mb-5 text-[#c42847]" />
             <form class="text-end absolute top-0 right-0" method="dialog">
                 <button
-                    class="text-[#c42847] font-serif hover:scale-104 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
+                    class="text-[#c42847] font-playfairdisplay hover:scale-104 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
                     type="submit">
                     Fermer
                 </button>
@@ -136,13 +142,13 @@
             <img class="border-1 border-[#c42847] relative w-full rounded-b-none sm:h-[400px] lg:h-[600px] w-95/100 transition duration-600 object-cover"
                 src="../images/festival-espagne.webp" alt="Vue d'une ville espagnole" />
             <div class="absolute inset-0 bg-black/40"></div>
-            <div class="absolute  text-5xl md:text-6xl my-auto lg:text-8xl text-white font-bold font-serif">
+            <div class="absolute  text-5xl md:text-6xl my-auto lg:text-8xl text-white font-bold font-playfairdisplay">
                 Événements
             </div>
         </section>
         <section class="bg-white border-t-2 border-[#c42847] py-10">
-            <p class="text-4xl font-serif text-[#c42847] text-center p-4">Un pays en vie!</p>
-            <p class="text-center font-serif text-xl text-gray-600">Découvrez la fête, les nouvelles</p>
+            <p class="text-4xl font-playfairdisplay text-[#c42847] text-center p-4">Un pays en vie!</p>
+            <p class="text-center font-playfairdisplay text-xl text-gray-600">Découvrez la fête, les nouvelles</p>
             <p class="text-center mt-2 text-gray-600">
                 Apprenez-en sur les différents événements de l'Espagne, et les nouvelles les plus récentes
             </p>
@@ -161,7 +167,7 @@
                             alt="Une foule se lançant des tomates pour la Tomatina" />
                     </div>
                     <div class="md:w-1/2 m-4">
-                        <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-serif text-[#c42847]">
+                        <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-playfairdisplay text-[#c42847]">
                             La Tomatina
                         </h2>
                         <div class="flex items-stretch">
@@ -206,7 +212,7 @@
                             alt="Sculptures artistiques pour Las Fallas" />
                     </div>
                     <div class="md:w-1/2 m-4">
-                        <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-serif text-[#c42847]">
+                        <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-playfairdisplay text-[#c42847]">
                             Las Fallas
                         </h2>
                         <div class="flex items-stretch">
@@ -238,7 +244,7 @@
                             src="../images/feriadeabril.jpg" alt="Un marché pour La Feria de Abril" />
                     </div>
                     <div class="md:w-1/2 m-4">
-                        <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-serif text-[#c42847]">
+                        <h2 class="text-3xl sm:text-5xl lg:text-6xl text-left font-playfairdisplay text-[#c42847]">
                             La Feria de Abril
                         </h2>
                         <div class="flex items-stretch">
@@ -262,8 +268,8 @@
         </section>
 
         <section class="bg-white border-t-2 border-[#c42847] py-10">
-            <p class="text-3xl sm:text-5xl lg:text-6xl font-serif text-[#c42847] text-center p-4">Les articles</p>
-            <p class="text-center font-serif text-xl text-gray-600">Les nouvelles de l'Espagne</p>
+            <p class="text-3xl sm:text-5xl lg:text-6xl font-playfairdisplay text-[#c42847] text-center p-4">Les articles</p>
+            <p class="text-center font-playfairdisplay text-xl text-gray-600">Les nouvelles de l'Espagne</p>
             <p class="text-center mt-2 text-gray-600">
                 Apprenez-en sur les différents événements de l'Espagne, et les nouvelles les plus récentes
             </p>
@@ -272,10 +278,10 @@
             <div class="w-90/100 grid-cols-1 md:grid-cols-2 grid">
                 <article
                     class="hover:scale-101 border-2 border-gray-200 min-h-100 h-auto flex flex-col justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
-                    <img class="h-full w-full max-h-[250px] md:max-h-100 object-cover"
-                        src="../images/mexico.avif" alt="Un marché pour La Feria de Abril" />
+                    <img class="h-full w-full max-h-[250px] md:max-h-100 object-cover" src="../images/mexico.avif"
+                        alt="Un marché pour La Feria de Abril" />
                     <div class="m-4">
-                        <h2 class="text-2xl lg:text-4xl text-left font-serif text-[#c42847]">
+                        <h2 class="text-2xl lg:text-4xl text-left font-playfairdisplay text-[#c42847]">
                             Le cinéma indigène arrive sur le Zócalo à Mexico
 
 
@@ -318,9 +324,11 @@
                                 programme ECAMC ( Stimulation for Audiovisual Creation for Indigenous and Afrodescendant
                                 Filmmakers of Mexico and Central America ).
                                 <br><br>
-                                <a class="underline text-[#c42847]" href="https://elpais.com/mexico/2026-11-21/el-cine-indigena-al-zocalo-capitalino.html">Lire la suite</a>
+                                <a class="underline text-[#c42847]"
+                                    href="https://elpais.com/mexico/2026-11-21/el-cine-indigena-al-zocalo-capitalino.html">Lire
+                                    la suite</a>
                             </p>
-                            
+
                         </div>
                     </div>
                 </article>
@@ -329,7 +337,7 @@
                     <img class="h-full w-full max-h-[250px] md:max-h-100 object-cover"
                         src="../images/3PQLDBQUMREYDFARIJ7PBTMHFE.avif" alt="Un marché pour La Feria de Abril" />
                     <div class="m-4">
-                        <h2 class="text-2xl lg:text-4xl text-left font-serif text-[#c42847]">
+                        <h2 class="text-2xl lg:text-4xl text-left font-playfairdisplay text-[#c42847]">
                             Le Festival du film du Caire fête ses 50 ans : une compétition aux moyens limités, mais
                             pleine d’âme.
 
@@ -368,9 +376,11 @@
                                 », explique Hussein Fahmy, star du cinéma arabe et président du CIFF, depuis une pièce
                                 attenante au théâtre de plein air de l'Opéra du Caire, lieu principal du festival.
                                 <br><br>
-                                <a class="underline text-[#c42847]" href="https://elpais.com/planeta-futuro/2026-11-24/el-festival-de-cine-de-el-cairo-cumple-50-anos-un-certamen-con-pocos-recursos-pero-con-alma.html">Lire la suite</a>
+                                <a class="underline text-[#c42847]"
+                                    href="https://elpais.com/planeta-futuro/2026-11-24/el-festival-de-cine-de-el-cairo-cumple-50-anos-un-certamen-con-pocos-recursos-pero-con-alma.html">Lire
+                                    la suite</a>
                             </p>
-                            
+
                         </div>
                     </div>
                 </article>
