@@ -18,10 +18,10 @@
 </style>
 </head>
 
-<body class="bg-[#f6f3f3] font-sans">
+<body class="bg-gray-100 font-sans">
     <!-- Header -->
     <header class="sticky top-0 z-50">
-        <div class="bg-white items-center justify-evenly flex xl:flex-row flex-col p-2">
+        <div class="bg-white border-b-1 border-[#c42847] items-center justify-evenly flex xl:flex-row flex-col p-2">
             <div class="flex items-center text-center gap-10">
                 <img class="h-18 w-18 py-1" src="../images/icone-espagne.webp" alt="Icone MAGAZINE DECOUVRIR" />
                 <h1 class="font-playfairdisplay text-[#c42847] text-4xl font-bold">MAGAZINE DÉCOUVRIR</h1>
@@ -69,8 +69,11 @@
                 </button>
             </nav>
         </div>
+
+        <!--Fil ariane-->
+
         <div
-            class="hidden sm:flex bg-white mt-1 p-3 border-1 border-[#c42847] w-60 rounded-lg mx-auto text-gray-600 justify-center">
+            class="hidden sm:flex bg-white mt-2 p-3 border-1 border-[#c42847] w-60 rounded-lg mx-auto text-gray-600 justify-center">
             <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
                 <li class="inline-flex items-center">
                     <a href="../index.html"
@@ -112,7 +115,7 @@
         </div>
         <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
             <div class="border-4 rounded-lg border-gray-200 mx-auto">
-                <img class="w-100 h-100 mb:0 rounded-lg object-cover" src="../images/romanlegoat.jpg"
+                <img class="w-100 h-100 mb-0 rounded-lg object-cover" src="../images/romanlegoat.jpg"
                     alt="Portrait de Roman" />
                 <p class="text-center p-4 text-xl text-gray-600">Roman Guertin</p>
                 <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
@@ -129,48 +132,37 @@
             </div>
         </div>
         <div>
-            <p class="border border-gray-200 rounded-xl p-1 mt-5 m-2 text-[#c42847]">Réalisé le 4 décembre, 2026</p>
+            <p class="border border-gray-200 rounded-xl p-1 mt-5 m-2 text-[#c42847]">Réalisé le 4 décembre 2026</p>
             <p class="border border-gray-200 rounded-xl p-1 m-2 text-[#c42847]">
                 Cégep de Saint-Jean-sur-Richelieu
             </p>
         </div>
-        <div class="border-4 rounded-lg mx-auto border-gray-200">
-            <img class="w-100 h-100 rounded-lg mb-0 object-cover" src="../images/Dilane.jfif"
-                alt="Portrait de Dilane" />
-            <p class="text-center text-xl p-4 text-gray-600">Dilane Pokam</p>
-            <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
-                <a href="mailto:pokamdilane16@gmail.com">Envoyer un courriel</a>
-            </p>
-        </div>
     </dialog>
 
-    <main id="haut">
-        <h1 class="font-bold text-5xl text-center text-[#c42847] font-playfairdisplay p-3 mt-5 ">
-            Découvrez l'Espagne
-        </h1>
-        <p class="text-xl text-center font-playfairdisplay mt-5 ">
-            Des palais, des places et des paysages qui racontent l'Espagne. Fais défiler les images, chaque légende
-            te donne un détail a retenir avant de parti.
-        </p>
+    <!-- ARtICLES -->
 
-        <h2 class="font-bold font-playfairdisplay text-3xl m-4">✦ Quelques villes pour commencer</h2>
-        <p class="font-playfairdisplay m-4">
-            Chaque ville a son ambiance. Voici ce qui les rend uniques, en quelques lignes
+    <main id="haut">
+        <p class="text-xl text-gray-600 text-center mb-10 font-playfairdisplay mt-5 ">
+            Des palais, des places et des paysages qui racontent l'Espagne. <br> Fais défiler les images, chaque légende
+            te donne un détail à retenir avant de partir.
         </p>
+        <h2 class="font-bold text-[#c42847] font-playfairdisplay p-4 bg-white rounded-xl text-center text-3xl m-4">✦
+            Quelques villes pour commencer</h2>
         <section class="flex justify-center py-4">
             <div class="w-95/100 items-start grid-cols-1 grid xl:grid-cols-2">
                 <article
-                    class="hover:scale-101 border-2 border-gray-200 shadow-xl flex flex-col sm:flex-row sm:h-[400px] overflow-hidden justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
+                    class="hover:scale-101 border-2 border-gray-200 shadow-xl flex flex-col sm:flex-row sm:h-[400px] justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
                     <img class="object-cover w-full h-[270px] sm:h-102 sm:w-2/5 shrink-0" src="../images/barcelone.jpg"
-                        alt="" />
+                        alt="Vue de Barcelone" />
                     <div class="m-4">
-                        <h1
-                            class="font-bold text-xl text-center font-playfairdisplay text-[#c42847] p-1 mb-3 mt-2 ml-2 hover:text-yellow-700">
+                        <h2
+                            class="font-bold text-xl text-center font-playfairdisplay text-[#c42847] p-1 mb-3 mt-2 ml-2 ">
                             Barcelone, entre mer et soleil
-                        </h1>
+                        </h2>
                         <div class="flex items-stretch">
-                            <p class="ml-2 text-gray-600">
-                                Capitale de la Catalogne, entre mer Méditerranée, Barcelone séduit par son charme
+                            <p class="ml-2 text-gray-600 ">
+                                Située au bord de la mer Méditerranée, Barcelone, capitale de la Catalogne, séduit par
+                                son charme
                                 unique, son architecture fascinante et ses rues animées.<br /><br />
                                 Entre plages ensoleillées, monuments emblématiques et ambiance chaleureuse,<br />
                                 la ville offre une expérience inoubliable où culture, détente et découverte se
@@ -181,18 +173,17 @@
                         </div>
                     </div>
                 </article>
-
                 <article
-                    class="hover:scale-101 border-2 border-gray-200 shadow-xl flex flex-col sm:flex-row sm:h-[400px] overflow-hidden justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
+                    class="hover:scale-101 border-2 border-gray-200 shadow-xl flex flex-col sm:flex-row sm:h-[400px] justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
                     <img class="object-cover w-full h-[270px] sm:h-102 sm:w-2/5 shrink-0" src="../images/madrid_1.jpg"
-                        alt="" />
+                        alt="Vue de Madrid" />
                     <div class="m-4">
-                        <h1
-                            class="font-bold text-xl text-center font-playfairdisplay text-[#c42847] p-1 mb-3 mt-2 ml-2 hover:text-yellow-700">
+                        <h2
+                            class="font-bold text-xl text-center font-playfairdisplay text-[#c42847] p-1 mb-3 mt-2 ml-2">
                             Madrid, au cœur de l'Espagne
-                        </h1>
+                        </h2>
                         <div class="flex items-stretch">
-                            <p class="ml-2 text-gray-600">
+                            <p class="ml-2 text-gray-600 ">
                                 Capitale vibrante de l'Espagne,<br />
                                 Madrid charme par son élégance,<br />
                                 ses magnifiques places et son riche patrimoine culturel.<br /><br />
@@ -205,18 +196,17 @@
                         </div>
                     </div>
                 </article>
-
                 <article
-                    class="hover:scale-101 border-2 border-gray-200 shadow-xl flex flex-col sm:flex-row sm:h-[400px] overflow-hidden justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
+                    class="hover:scale-101 border-2 border-gray-200 shadow-xl flex flex-col sm:flex-row sm:h-[400px] justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
                     <img class="object-cover w-full h-[270px] sm:h-102 sm:w-2/5 shrink-0" src="../images/seville_2.jpg"
-                        alt="" />
+                        alt="Vue de Séville" />
                     <div class="m-4">
-                        <h1
-                            class="font-bold text-xl text-center font-playfairdisplay text-[#c42847] p-1 mb-3 mt-2 ml-2 hover:text-yellow-700">
+                        <h2
+                            class="font-bold text-xl text-center font-playfairdisplay text-[#c42847] p-1 mb-3 mt-2 ml-2 ">
                             Séville, la beauté andalouse
-                        </h1>
+                        </h2>
                         <div class="flex items-stretch">
-                            <p class="ml-2 text-gray-600 ">
+                            <p class="ml-2 text-gray-600">
                                 Séville est une ville pleine de charme,<br />
                                 célèbre pour son architecture spectaculaire,<br />
                                 ses ruelles colorées et son ambiance chaleureuse.<br /><br />
@@ -229,24 +219,23 @@
                         </div>
                     </div>
                 </article>
-
                 <article
-                    class="hover:scale-101 border-2 border-gray-200 shadow-xl flex flex-col sm:flex-row sm:h-[400px] overflow-hidden justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
+                    class="hover:scale-101 border-2 border-gray-200 shadow-xl flex flex-col sm:flex-row sm:h-[400px] justify-center transition duration-400 rounded-lg bg-white mt-1 m-3 overflow-hidden">
                     <img class="object-cover w-full h-[270px] sm:h-102 sm:w-2/5 shrink-0" src="../images/DEL-REY.jpg"
-                        alt="" />
+                        alt="Vue de Málaga" />
                     <div class="m-4">
-                        <h1
-                            class="font-bold text-xl text-center font-playfairdisplay text-[#c42847] p-1 mb-3 mt-2 ml-2 hover:text-yellow-700">
+                        <h2
+                            class="font-bold text-xl text-center font-playfairdisplay text-[#c42847] p-1 mb-3 mt-2 ml-2">
                             Málaga : l’essentiel entre mer et histoire
-                        </h1>
+                        </h2>
                         <div class="flex items-stretch">
-                            <p class="ml-2 text-gray-600">
-                                Malaga est une ville côtière d'Andalousie,<br />
+                            <p class="ml-2 text-gray-600 ">
+                                Málaga est une ville côtière d'Andalousie,<br />
                                 dans le sud de l'Espagne, qui allie patrimoine millénaire,<br />
-                                vie culturelle dynamique, plages méditerranéennes et gastronomie ensoleillée.<br />
+                                vie culturelle dynamique, plages méditerranéennes et gastronomie ensoleillée.<br /><br>
                                 Ville natale de Pablo Picasso et porte d'entrée de la Costa del Sol, elle se
                                 découvre facilement à pied entre centre historique,<br />
-                                port et bord de mer. <br /><a
+                                port et bord de mer. <br /><br><a
                                     class="font-playfairdisplay text-[#c42847] underline ml-2 inline-block hover:-skew-x-30 transition duration-900 hover:scale-103"
                                     href="#Galerie">Voir dans la Galerie</a>
                             </p>
@@ -255,185 +244,183 @@
                 </article>
             </div>
         </section>
-
-        <section class="mt-[40px] relative items-top overflow-hidden flex justify-center">
-            <img class="relative w-full" src="../images/valencia.jpg" />
+        <section class="mt-[40px] border-b-2 border-t-2 border-[#c42847] relative items-start overflow-hidden flex justify-center">
+            <img class="relative w-full" src="../images/valencia.jpg" alt="Paysage de Valence" />
         </section>
-        <section class="mt-5">
-            <div class="grid">
+        <section class="mt-5 mx-auto max-w-300 bg-white p-4 px-15 rounded-xl border-1 border-gray-200">
+            <h1 class="text-center text-[#c42847] font-playfairdisplay font-bold text-4xl uppercase">Questions Utiles</h1>
+            <div class="grid max-w-200 mx-auto gap-5">
                 <button
-                    class="hover:scale-123 mt-5 hover:text-[#E193A3] font-bold hover:underline text-[#c42847] hover:bg-red-300 hover:text-black transition-colors duration-[1s] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
+                    class="hover:scale-103 mt-5 hover:text-[#E193A3] font-bold hover:underline text-[#c42847] hover:bg-[#c42847] hover:text-white duration-[1s] whitespace-nowrap px-4 py-3 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
                     type="button" commandfor="partir" command="show-modal">
                     Quand partir ?
                 </button>
+
                 <dialog class="rounded-lg mx-auto my-auto w-1/2 h-1/2 p-6" id="partir"
-                    aria-labelledby="meilleur-moment">
+                    aria-labelledby="titre-meilleur-moment">
                     <div class="relative">
                         <hr class="mb-5 text-[#c42847]" />
                         <form class="text-end absolute top-0 right-0" method="dialog">
                             <button
-                                class="text-yellow-700 mt-2 font-playfairdisplay hover:scale-104 border-2 border-yellow-700 rounded-lg p-1 transition duration-300"
+                                class="text-[#c42847] mt-2 font-playfairdisplay hover:scale-102 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
                                 type="submit">
                                 Fermer
                             </button>
                         </form>
                     </div>
                     <div class="mt-4">
-                        <h3 class="font-bold mb-3 font-playfairdisplay text-yellow-600">
+                        <h3 id="titre-meilleur-moment"
+                            class="font-bold font-playfairdisplay text-xl mb-3 text-[#c42847]">
                             Quelle est la meilleure période pour visiter l'Espagne ?
                         </h3>
-                        <p class="font-playfairdisplay">
+                        <p class="text-gray-600">
                             L'Espagne se visite toute l'année, mais le printemps (avril à juin) et l'automne
                             (septembre à octobre) sont les périodes idéales pour profiter de températures agréables,
-                            découvrir les villes et explorer les paysages sans trop de chaleur. L'été est parfait
+                            découvrir les villes et explorer les paysages sans trop de chaleur. <br><br> L'été est
+                            parfait
                             pour les amateurs de plages et de soleil, tandis que l'hiver offre une ambiance plus
                             calme et authentique.
                         </p>
-                        <p class="font-bold mb-3 font-playfairdisplay mt-3">
+                        <p class="mb-3 text-[#c42847] mt-5">
                             Choisissez votre saison et laissez-vous emporter par la magie de l'Espagne !
                         </p>
                     </div>
                 </dialog>
                 <button
-                    class="hover:scale-123 hover:text-[#E193A3] hover:underline font-bold text-[#c42847] duration-[1s] hover:bg-red-300 hover:text-black whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
+                    class="hover:scale-103 hover:text-[#E193A3] hover:underline font-bold text-[#c42847] duration-[1s] hover:bg-[#c42847] hover:text-white whitespace-nowrap px-4 py-3 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
                     type="button" commandfor="budget" command="show-modal">
-                    Quel budget prevoire ?
+                    Quel budget prévoir ?
                 </button>
-                <dialog class="rounded-lg mx-auto my-auto w-1/2 h-1/2 p-6" id="budget" aria-labelledby="prevoire">
+                <dialog class="rounded-lg mx-auto my-auto w-1/2 h-1/2 p-6" id="budget" aria-labelledby="titre-budget">
                     <div class="relative">
                         <hr class="mb-5 text-[#c42847]" />
                         <form class="text-end absolute top-0 right-0" method="dialog">
                             <button
-                                class="text-yellow-700 mt-2 font-playfairdisplay hover:scale-104 border-2 border-yellow-700 rounded-lg p-1 transition duration-300"
+                                class="text-[#c42847] mt-2 font-playfairdisplay hover:scale-104 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
                                 type="submit">
                                 Fermer
                             </button>
                         </form>
                     </div>
                     <div class="mt-4">
-                        <h3 class="font-bold mb-3 font-playfairdisplay text-yellow-600">
+                        <h3 id="titre-budget" class="font-bold font-playfairdisplay text-xl mb-3 text-[#c42847]">
                             Quel budget prévoir pour visiter l'Espagne ?
                         </h3>
-                        <p class="font-playfairdisplay">
+                        <p class="text-gray-600">
                             L'Espagne est une destination qui s'adapte à différents budgets. Pour un séjour d'une
                             semaine, prévoyez environ 700 à 1 200 € par personne, incluant l'hébergement, les repas,
-                            les transports et les activités. Les voyageurs souhaitant plus de confort peuvent
+                            les transports et les activités. <br><br> Les voyageurs souhaitant plus de confort peuvent
                             prévoir un budget plus élevé. Pour économiser, privilégiez les réservations à l'avance,
                             les transports en commun et les restaurants locaux.
                         </p>
-                        <p class="font-bold mb-3 font-playfairdisplay mt-3">
-                            Avec un peu de préparation, profitez pleinement de l'Espagne sans dépasser votre budget
-                            !
+                        <p class="mb-3 text-[#c42847] mt-5">
+                            Avec un peu de préparation, profitez pleinement de l'Espagne sans dépasser votre budget !
                         </p>
                     </div>
                 </dialog>
                 <button
-                    class="hover:scale-123 hover:text-[#E193A3] hover:underline font-bold duration-[1s] hover:bg-red-300 hover:text-black text-[#c42847] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
+                    class="hover:scale-103 hover:text-[#E193A3] hover:underline font-bold duration-[1s] hover:bg-[#c42847] hover:text-white text-[#c42847] whitespace-nowrap px-4 py-3 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
                     type="button" commandfor="deplacer" command="show-modal">
                     Comment se déplacer ?
                 </button>
                 <dialog class="rounded-lg mx-auto my-auto w-1/2 h-1/2 p-6" id="deplacer"
-                    aria-labelledby="comment se deplacer">
+                    aria-labelledby="titre-deplacement">
                     <div class="relative">
                         <hr class="mb-5 text-[#c42847]" />
                         <form class="text-end absolute top-0 right-0" method="dialog">
                             <button
-                                class="text-yellow-700 mt-2 font-playfairdisplay hover:scale-104 border-2 border-yellow-700 rounded-lg p-1 transition duration-300"
+                                class="text-[#c42847] mt-2 font-playfairdisplay hover:scale-104 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
                                 type="submit">
                                 Fermer
                             </button>
                         </form>
                     </div>
                     <div class="mt-4">
-                        <h3 class="font-bold mb-3 font-playfairdisplay text-yellow-600">
+                        <h3 id="titre-deplacement" class="font-bold font-playfairdisplay text-xl mb-3 text-[#c42847]">
                             Comment se déplacer en Espagne ?
                         </h3>
-                        <p class="font-playfairdisplay">
+                        <p class="text-gray-600">
                             L'Espagne dispose d'un excellent réseau de transport qui facilite les déplacements. Dans
                             les grandes villes comme Madrid, Barcelone et Séville, le métro, les bus et les tramways
-                            sont pratiques et économiques. Pour voyager entre les villes, le train à grande vitesse
+                            sont pratiques et économiques. <br><br> Pour voyager entre les villes, le train à grande vitesse
                             (AVE) est une excellente option. Vous pouvez également louer une voiture pour explorer
                             les villages et les paysages à votre rythme.
                         </p>
-                        <p class="font-bold mb-3 font-playfairdisplay mt-3">
+                        <p class="mb-3 text-[#c42847] mt-5">
                             Que ce soit en train, en bus ou en voiture, partez à la découverte de l'Espagne en toute
                             liberté !
                         </p>
                     </div>
                 </dialog>
                 <button
-                    class="hover:scale-123 hover:text-[#E193A3] hover:underline font-bold duration-[1s] hover:bg-red-300 hover:text-black text-[#c42847] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
+                    class="hover:scale-103 hover:text-[#E193A3] hover:underline font-bold duration-[1s] hover:bg-[#c42847] hover:text-white text-[#c42847] whitespace-nowrap px-4 py-3 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
                     type="button" commandfor="visites" command="show-modal">
                     Faut-il réserver les visites ?
                 </button>
+
                 <dialog class="rounded-lg mx-auto my-auto w-1/2 h-1/2 p-6" id="visites"
-                    aria-labelledby=" reserver les visites">
+                    aria-labelledby="titre-reserver-visites">
                     <div class="relative">
                         <hr class="mb-5 text-[#c42847]" />
                         <form class="text-end absolute top-0 right-0" method="dialog">
                             <button
-                                class="text-yellow-700 mt-2 font-playfairdisplay hover:scale-104 border-2 border-yellow-700 rounded-lg p-1 transition duration-300"
+                                class="text-[#c42847] mt-2 font-playfairdisplay hover:scale-104 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
                                 type="submit">
                                 Fermer
                             </button>
                         </form>
                     </div>
                     <div class="mt-4">
-                        <h3 class="font-bold mb-3 font-playfairdisplay text-yellow-600">
+                        <h3 id="titre-reserver-visites"
+                            class="font-bold font-playfairdisplay text-xl mb-3 text-[#c42847]">
                             Faut-il réserver les visites à l'avance ?
                         </h3>
-                        <p class="font-playfairdisplay">
+                        <p class="text-gray-600">
                             Oui, il est conseillé de réserver certaines visites à l'avance, surtout les monuments et
                             attractions les plus populaires comme la Sagrada Família à Barcelone, le palais royal de
-                            Madrid ou l'Alhambra de Grenade. En haute saison, les billets peuvent rapidement être
+                            Madrid ou l'Alhambra de Grenade. <br><br> En haute saison, les billets peuvent rapidement être
                             épuisés. Pour les musées, les visites guidées et certaines activités, la réservation
                             permet également de gagner du temps et d'éviter les longues files d'attente.
                         </p>
-                        <p class="font-bold mb-3 font-playfairdisplay mt-3">
+                        <p class="mb-3 text-[#c42847] mt-5">
                             Un peu d'organisation vous permettra de profiter pleinement de votre séjour en Espagne !
                         </p>
                     </div>
                 </dialog>
                 <button
-                    class="hover:scale-123 hover:text-[#E193A3] duration-[1s] hover:underline font-bold hover:bg-red-300 hover:text-black text-[#c42847] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
+                    class="hover:scale-103 hover:text-[#E193A3] duration-[1s] hover:underline font-bold hover:bg-[#c42847] hover:text-white text-[#c42847] whitespace-nowrap px-4 py-3 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
                     type="button" commandfor="apprendre" command="show-modal">
                     Quels mots utiles apprendre ?
                 </button>
-                <dialog class="rounded-lg mx-auto my-auto w-1/2 h-1/2 p-6" id="apprendre" aria-labelledby="mots utiles">
+                <dialog class="rounded-lg mx-auto my-auto w-1/2 h-1/2 p-6" id="apprendre"
+                    aria-labelledby="titre-mots-utiles">
                     <div class="relative">
                         <hr class="mb-5 text-[#c42847]" />
                         <form class="text-end absolute top-0 right-0" method="dialog">
                             <button
-                                class="text-yellow-700 mt-2 font-playfairdisplay hover:scale-104 border-2 border-yellow-700 rounded-lg p-1 transition duration-300"
+                                class="text-[#c42847] mt-2 font-playfairdisplay hover:scale-103 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
                                 type="submit">
                                 Fermer
                             </button>
                         </form>
                     </div>
                     <div class="mt-4">
-                        <h3 class="font-bold mb-3 font-playfairdisplay text-yellow-600">
+                        <h3 id="titre-mots-utiles" class="font-bold font-playfairdisplay text-xl mb-3 text-[#c42847]">
                             Quels mots utiles apprendre avant de partir en Espagne ?
                         </h3>
                         <div>
-                            <ul class="list-disc list-inside space-y-2">
-                                <li><span class="font-bold font-playfairdisplay">Hola :</span>Bonjour</li>
-                                <li><span class="font-bold font-playfairdisplay">Gracias :</span> Merci</li>
-                                <li><span class="font-bold font-playfairdisplay">Por favor :</span>S'il vous plaît</li>
-                                <li><span class="font-bold font-playfairdisplay">Buenos días :</span>Bonjour (le matin)</li>
-                                <li>
-                                    <span class="font-bold font-playfairdisplay">¿Cuánto cuesta? : </span>Combien ça coûte ?
-                                </li>
-                                <li>
-                                    <span class="font-bold font-playfairdisplay">No entiendo :</span>Je ne comprends pas.
-                                </li>
-                                <li>
-                                    <span class="font-bold font-playfairdisplay">¿Habla francés? :</span> Parlez-vous
-                                    français ?
-                                </li>
-                                <li><span class="font-bold font-playfairdisplay">Adiós :</span>Au revoir</li>
+                            <ul class="list-disc text-gray-600 list-inside space-y-2">
+                                <li><span class="font-bold">Hola :</span> Bonjour</li>
+                                <li><span class="font-bold">Gracias :</span> Merci</li>
+                                <li><span class="font-bold">Por favor :</span> S'il vous plaît</li>
+                                <li><span class="font-bold">Buenos días :</span> Bonjour (le matin)</li>
+                                <li><span class="font-bold">¿Cuánto cuesta? :</span> Combien ça coûte ?</li>
+                                <li><span class="font-bold">No entiendo :</span> Je ne comprends pas.</li>
+                                <li><span class="font-bold">¿Habla francés? :</span> Parlez-vous français ?</li>
+                                <li><span class="font-bold">Adiós :</span> Au revoir</li>
                             </ul>
                         </div>
-                        <p class="font-bold mb-3 font-playfairdisplay mt-3">
+                        <p class="mb-3 text-[#c42847] mt-5">
                             Pas besoin de parler couramment espagnol : quelques mots suffisent pour faciliter vos
                             rencontres et profiter davantage de votre aventure !
                         </p>
@@ -443,38 +430,77 @@
             </div>
         </section>
         <section>
-            <h1 id="Galerie" class="text-xl my-[20px] text-[#5a1226] m-4 font-bold font-playfairdisplay uppercase">
-                ✦ Galerie
-            </h1>
-            <div class="bg-white border border-gray-400 rounded-lg mb-6 p-3 m-4 ">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-                    <div class="border h-[250px]  gap-4 hover:scale-101">
-                        <img class="object-cover overflow-hidden w-full h-full" src="../images/camp_nou.jfif" />
+            <h2 id="Galerie"
+                class="text-5xl text-center my-[20px] text-[#c42847] m-4 font-bold font-playfairdisplay uppercase">
+                Galerie
+            </h2>
+            <div class="bg-white border-1 border-gray-200 rounded-lg mb-6 p-10 m-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <div class="max-h-[450px] hover:scale-101 transition duration-400">
+                        <figure>
+                            <img class="block object-cover rounded-lg w-full h-[300px]" src="../images/camp_nou.jfif"
+                                alt="Stade Camp Nou à Barcelone" />
+                            <figcaption class="text-gray-600 mt-2">
+                                ✦ Le stade Camp Nou à Barcelone
+                            </figcaption>
+                        </figure>
                     </div>
-                    <div class="border h-[250px]  gap-4 hover:scale-101 transition duration-400">
-                        <img class="object-cover overflow-hidden w-full h-full" src="../images/sol_barcelone.jfif" />
+                    <div class="max-h-[450px] min-h-[250px] hover:scale-101 transition duration-400">
+                        <figure>
+                            <img class="block object-cover rounded-lg w-full h-[300px]"
+                                src="../images/sol_barcelone.jfif" alt="Coucher de soleil à Barcelone" />
+                            <figcaption class="text-gray-600 mt-2">
+                                ✦ Un magnifique coucher de soleil sur la côte espagnole
+                            </figcaption>
+                        </figure>
                     </div>
-                    <div class="border h-[250px]  gap-4 hover:scale-101 transition duration-400">
-                        <img class="object-cover overflow-hidden w-full h-full" src="../images/seville_3.jpg" />
+                    <div class="max-h-[450px] min-h-[250px] hover:scale-101 transition duration-400">
+                        <figure>
+                            <img class="block object-cover rounded-lg w-full h-[300px]" src="../images/seville_3.jpg"
+                                alt="Place d'Espagne à Séville" />
+                            <figcaption class="text-gray-600 mt-2">
+                                ✦ La magnifique Plaza de España à Séville
+                            </figcaption>
+                        </figure>
                     </div>
-                    <div class="border h-[250px]  gap-4 hover:scale-101 transition duration-400">
-                        <img class="object-cover overflow-hidden w-full h-full" src="../images/seville_1.jpg" />
+                    <div class="max-h-[450px] min-h-[250px] hover:scale-101 transition duration-400">
+                        <figure>
+                            <img class="block object-cover rounded-lg w-full h-[300px]" src="../images/seville_1.jpg"
+                                alt="Vue sur la ville de Málaga" />
+                            <figcaption class="text-gray-600 mt-2">
+                                ✦ L'Alcazaba et le port de Málaga
+                            </figcaption>
+                        </figure>
                     </div>
-                    <div class="border h-[250px]  gap-4 hover:drop-shadow-2xl hover:scale-101 transition duration-400">
-                        <img class="object-cover overflow-hidden w-full h-full" src="../images/malaga.jpg" />
+                    <div
+                        class="max-h-[450px] min-h-[250px] hover:drop-shadow-2xl hover:scale-101 transition duration-400">
+                        <figure>
+                            <img class="block object-cover rounded-lg w-full h-[300px]" src="../images/malaga.jpg"
+                                alt="Alhambra de Grenade" />
+                            <figcaption class="text-gray-600 mt-2">
+                                ✦ L'Alhambra, architectural de Grenade
+                            </figcaption>
+                        </figure>
                     </div>
-                    <div class="border h-[250px]  gap-4 hover:scale-101 transition duration-400">
-                        <img class="object-cover overflow-hidden w-full h-full" src="../images/istockphoto.jpg" />
+                    <div class="max-h-[450px] min-h-[250px] hover:scale-101 transition duration-400">
+                        <figure>
+                            <img class="block object-cover rounded-lg w-full h-[300px]" src="../images/istockphoto.jpg"
+                                alt="Village côtier espagnol" />
+                            <figcaption class="text-gray-600 mt-2">
+                                ✦ Un magnifique village sur la côte méditerranéenne
+                            </figcaption>
+                        </figure>
                     </div>
+
                 </div>
             </div>
         </section>
-        <a class="hover:scale-103 fixed right-0 bottom-5 text-center pr-15 rounded-r-none hover:text-[#E193A3]hover:border-[#E193A3] transition duration-300 p-2 border-2 bg-[#c42847] text-white rounded-lg"
+        <a class="hover:scale-103 fixed right-0 bottom-5 text-center pr-15 rounded-r-none hover:text-[#E193A3] hover:border-[#E193A3] transition duration-300 p-2 border-2 bg-[#c42847] text-white rounded-lg"
             href="#haut">Retourner en haut <span class="inline-block animate-bounce">↑</span></a>
     </main>
     <footer class="bottom-0 flex items-center justify-center gap-5 p-5 w-full text-[#c42847] bg-white">
-        <h1 class="text-xl font-bold">Magasine Découvrir   ©</h1>
-        <h1>Tout droits réservés 2026</h1>
+        <p class="text-xl font-bold">Magazine Découvrir &nbsp; &copy;</p>
+        <p>Tous droits réservés 2026</p>
     </footer>
 </body>
 
