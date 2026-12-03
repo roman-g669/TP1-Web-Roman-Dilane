@@ -1,190 +1,261 @@
 <!doctype html>
 <html lang="fr">
+    <head>
+        <link rel="icon" type="image/png" sizes="32x32" href="../images/icone-espagne.webp" />
+        <meta charset="UTF-8" />
+        <title>Magazine Découvrir</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <style type="text/tailwindcss"></style>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+            rel="stylesheet" />
+        <style type="text/tailwindcss">
+            @theme {
+                --font-playfairdisplay: "Playfair Display", sans-serif;
+            }
+        </style>
+    </head>
 
-<head>
-    <link rel="icon" type="image/png" sizes="32x32" href="../images/icone-espagne.webp" />
-    <meta charset="UTF-8" />
-    <title>Magazine Découvrir</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <style type="text/tailwindcss"></style>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-        rel="stylesheet">
-    <style type="text/tailwindcss">
-        @theme {
-        --font-playfairdisplay: "Playfair Display", sans-serif;
-    }
-</style>
-</head>
+    <body class="bg-gray-100 font-sans">
+        <!-- Header -->
+        <header class="sticky top-0 z-50">
+            <div class="bg-white border-b-1 border-[#c42847] items-center justify-evenly flex xl:flex-row flex-col p-2">
+                <div class="flex items-center text-center gap-10">
+                    <img class="h-18 w-18 py-1" src="../images/icone-espagne.webp" alt="Icone MAGAZINE DECOUVRIR" />
+                    <h1 class="font-playfairdisplay text-[#c42847] text-4xl font-bold">MAGAZINE DÉCOUVRIR</h1>
+                </div>
+                <!-- Nav mobile -->
+                <details class="lg:hidden w-full text-center">
+                    <summary class="text-[#c42847] text-2xl font-playfairdisplay font-bold">Menu</summary>
+                    <nav class="flex flex-col text-start mb-5 text-lg font-bold">
+                        <a
+                            class="hover:scale-103 text-[#c42847] hover:underline shadow-md font-playfairdisplay transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
+                            href="../index.html"
+                            >Accueil</a
+                        >
+                        <a
+                            class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                            href="galerie.html"
+                            >Galerie</a
+                        >
+                        <a
+                            class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                            href="histoire.html"
+                            >Histoire</a
+                        >
+                        <a
+                            class="hover:scale-103 underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                            href="ressources.html"
+                            >Ressources</a
+                        >
+                        <a
+                            class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                            href="evenements.html"
+                            >Événements</a
+                        >
+                        <button
+                            class="hover:scale-103 hover:underline text-[#c42847] px-4 p-2 text-start rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
+                            type="button"
+                            commandfor="a-propos"
+                            command="show-modal">
+                            À propos
+                        </button>
+                    </nav>
+                </details>
 
-<body class="bg-gray-100 font-sans">
-    <!-- Header -->
-    <header class="sticky top-0 z-50">
-        <div class="bg-white border-b-1 border-[#c42847] items-center justify-evenly flex xl:flex-row flex-col p-2">
-            <div class="flex items-center text-center gap-10">
-                <img class="h-18 w-18 py-1" src="../images/icone-espagne.webp" alt="Icone MAGAZINE DECOUVRIR" />
-                <h1 class="font-playfairdisplay text-[#c42847] text-4xl font-bold">MAGAZINE DÉCOUVRIR</h1>
-            </div>
-            <!-- Nav mobile -->
-            <details class="lg:hidden w-full text-center">
-                <summary class="text-[#c42847] text-2xl font-playfairdisplay font-bold">Menu</summary>
-                <nav class="flex flex-col text-start mb-5 text-lg font-bold">
-                    <a class="hover:scale-103 text-[#c42847] hover:underline shadow-md font-playfairdisplay transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
-                        href="../index.html">Accueil</a>
-                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                        href="galerie.html">Galerie</a>
-                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                        href="histoire.html">Histoire</a>
-                    <a class="hover:scale-103 underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                        href="ressources.html">Ressources</a>
-                    <a class="hover:scale-103 hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                        href="evenements.html">Événements</a>
+                <!-- Nav ordinateur -->
+
+                <nav
+                    class="hidden lg:flex mt-10 lg:mt-0 lg:items-center justify-evenly items-stretch gap-2 text-lg font-bold">
+                    <a
+                        class="hover:scale-103 hover:text-[#E193A3] text-[#c42847] hover:underline shadow-md font-playfairdisplay transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
+                        href="../index.html"
+                        >Accueil</a
+                    >
+                    <a
+                        class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                        href="galerie.html"
+                        >Galerie</a
+                    >
+                    <a
+                        class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                        href="histoire.html"
+                        >Histoire</a
+                    >
+                    <a
+                        class="hover:scale-103 hover:text-[#E193A3] underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                        href="ressources.html"
+                        >Ressources</a
+                    >
+                    <a
+                        class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
+                        href="evenements.html"
+                        >Événements</a
+                    >
                     <button
-                        class="hover:scale-103 hover:underline text-[#c42847] px-4 p-2 text-start rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
-                        type="button" commandfor="a-propos" command="show-modal">
+                        class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
+                        type="button"
+                        commandfor="a-propos"
+                        command="show-modal">
                         À propos
                     </button>
                 </nav>
-            </details>
+            </div>
 
-            <!-- Nav ordinateur -->
+            <div
+                class="hidden sm:flex bg-white mt-2 p-3 border-1 border-[#c42847] w-60 rounded-lg mx-auto text-gray-600 justify-center">
+                <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
+                    <li class="inline-flex items-center">
+                        <a
+                            href="../index.html"
+                            class="inline-flex text-[#c42847] items-center text-sm text-body hover:text-fg-brand">
+                            Accueil
+                        </a>
+                    </li>
+                    <li aria-current="page">
+                        <div class="flex items-center space-x-1.5">
+                            <svg
+                                class="w-3.5 h-3.5 rtl:rotate-180 text-body"
+                                aria-hidden="true"
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                fill="none"
+                                viewBox="0 0 24 24">
+                                <path
+                                    stroke="currentColor"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="m9 5 7 7-7 7" />
+                            </svg>
+                            <span class="inline-flex items-center text-sm text-body-subtle">Ressources</span>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </header>
 
-            <nav
-                class="hidden lg:flex mt-10 lg:mt-0 lg:items-center justify-evenly items-stretch gap-2 text-lg font-bold">
-                <a class="hover:scale-103 hover:text-[#E193A3] text-[#c42847] hover:underline shadow-md font-playfairdisplay transition duration-300 px-4 p-2 border border-gray-200 rounded-xl"
-                    href="../index.html">Accueil</a>
-                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                    href="galerie.html">Galerie</a>
-                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                    href="histoire.html">Histoire</a>
-                <a class="hover:scale-103 hover:text-[#E193A3] underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                    href="ressources.html">Ressources</a>
-                <a class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] shadow-md font-playfairdisplay px-4 p-2 rounded-xl border border-gray-100 my-auto transition duration-300"
-                    href="evenements.html">Événements</a>
-                <button
-                    class="hover:scale-103 hover:text-[#E193A3] hover:underline text-[#c42847] whitespace-nowrap px-4 p-2 rounded-xl border border-gray-100 shadow-md font-playfairdisplay my-auto transition duration-300"
-                    type="button" commandfor="a-propos" command="show-modal">
+        <!-- A propos -->
+
+        <dialog
+            class="rounded-lg mx-auto my-auto w-3/4 md:w-1/2 md:h-4/6 md:h-1/2 p-6"
+            id="a-propos"
+            aria-labelledby="titre-a-propos">
+            <div class="relative">
+                <h2
+                    class="sm:text-center text-[#c42847] text-2xl md:text-5xl mb-5 font-playfairdisplay"
+                    id="titre-a-propos">
                     À propos
-                </button>
-            </nav>
-        </div>
-
-        <div
-            class="hidden sm:flex bg-white mt-2 p-3 border-1 border-[#c42847] w-60 rounded-lg mx-auto text-gray-600 justify-center">
-            <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
-                <li class="inline-flex items-center">
-                    <a href="../index.html"
-                        class="inline-flex text-[#c42847] items-center text-sm text-body hover:text-fg-brand">
-                        Accueil
-                    </a>
-                </li>
-                <li aria-current="page">
-                    <div class="flex items-center space-x-1.5">
-                        <svg class="w-3.5 h-3.5 rtl:rotate-180 text-body" aria-hidden="true"
-                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
-                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="m9 5 7 7-7 7" />
-                        </svg>
-                        <span class="inline-flex items-center text-sm text-body-subtle">Ressources</span>
-                    </div>
-                </li>
-            </ol>
-        </div>
-    </header>
-
-    <!-- A propos -->
-
-    <dialog class="rounded-lg mx-auto my-auto w-3/4 md:w-1/2 md:h-4/6 md:h-1/2 p-6" id="a-propos"
-        aria-labelledby="titre-a-propos">
-        <div class="relative">
-            <h2 class="sm:text-center text-[#c42847] text-2xl md:text-5xl mb-5 font-playfairdisplay"
-                id="titre-a-propos">
-                À propos
-            </h2>
-            <hr class="mb-5 text-[#c42847]" />
-            <form class="text-end absolute top-0 right-0" method="dialog">
-                <button
-                    class="text-[#c42847] font-playfairdisplay hover:scale-104 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
-                    type="submit">
-                    Fermer
-                </button>
-            </form>
-        </div>
-        <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
-            <div class="border-4 rounded-lg border-gray-200 mx-auto">
-                <img class="w-100 h-100 mb:0 rounded-lg object-cover" src="../images/romanlegoat.jpg"
-                    alt="Portrait de Roman" />
-                <p class="text-center p-4 text-xl text-gray-600">Roman Guertin</p>
-                <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
-                    <a href="mailto:romanguertin@gmail.com">Envoyer un courriel</a>
+                </h2>
+                <hr class="mb-5 text-[#c42847]" />
+                <form class="text-end absolute top-0 right-0" method="dialog">
+                    <button
+                        class="text-[#c42847] font-playfairdisplay hover:scale-104 border-2 border-[#c42847] rounded-lg p-1 transition duration-300"
+                        type="submit">
+                        Fermer
+                    </button>
+                </form>
+            </div>
+            <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
+                <div class="border-4 rounded-lg border-gray-200 mx-auto">
+                    <img
+                        class="w-100 h-100 mb:0 rounded-lg object-cover"
+                        src="../images/romanlegoat.jpg"
+                        alt="Portrait de Roman" />
+                    <p class="text-center p-4 text-xl text-gray-600">Roman Guertin</p>
+                    <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
+                        <a href="mailto:romanguertin@gmail.com">Envoyer un courriel</a>
+                    </p>
+                </div>
+                <div class="border-4 rounded-lg mx-auto border-gray-200">
+                    <img
+                        class="w-100 h-100 rounded-lg mb-0 object-cover"
+                        src="../images/Dilane.jfif"
+                        alt="Portrait de Dilane" />
+                    <p class="text-center text-xl p-4 text-gray-600">Dilane Pokam</p>
+                    <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
+                        <a href="mailto:pokamdilane16@gmail.com">Envoyer un courriel</a>
+                    </p>
+                </div>
+            </div>
+            <div>
+                <p class="border border-gray-200 rounded-xl p-1 mt-5 m-2 text-[#c42847]">Réalisé le 4 décembre, 2026</p>
+                <p class="border border-gray-200 rounded-xl p-1 m-2 text-[#c42847]">
+                    Cégep de Saint-Jean-sur-Richelieu
                 </p>
             </div>
-            <div class="border-4 rounded-lg mx-auto border-gray-200">
-                <img class="w-100 h-100 rounded-lg mb-0 object-cover" src="../images/Dilane.jfif"
-                    alt="Portrait de Dilane" />
-                <p class="text-center text-xl p-4 text-gray-600">Dilane Pokam</p>
-                <p class="hover:scale-103 text-center mb-2 underline text-[#c42847] transition duration-300">
-                    <a href="mailto:pokamdilane16@gmail.com">Envoyer un courriel</a>
-                </p>
-            </div>
-        </div>
-        <div>
-            <p class="border border-gray-200 rounded-xl p-1 mt-5 m-2 text-[#c42847]">Réalisé le 4 décembre, 2026</p>
-            <p class="border border-gray-200 rounded-xl p-1 m-2 text-[#c42847]">
-                Cégep de Saint-Jean-sur-Richelieu
-            </p>
-        </div>
-    </dialog>
+        </dialog>
 
-    <main id="haut">
-        <article>
-            <h1 class="text-4xl font-playfairdisplay text-[#c42847] text-center p-4 m-4">
-                Quelques sites incroyables pour mieux apprendre sur l'Espagne
-            </h1>
-            <div
-                class="flex gap-3 mx-auto justify-center m-4 font-playfairdisplay max-w-300 rounded-xl p-4 m-4 text-gray-600 p-5 border-2 border-gray-200 bg-white">
-                <a class="hover:scale-101 p-5 border border-[#c42847] text-[#c42847] rounded-lg"
-                    href="https://www.intrepidtravel.com/de/spain?gclsrc=aw.ds&gad_source=1&gad_campaignid=21441336425&gbraid=0AAAAADg3SMFYR6FNunUsCPvJe5Q_Dptas&gclid=Cj0KCQiA2rTYBhDKARIsAG12Uan0OZfngAARUkf8qrMskTihBZ4Csne2ZFB0ERhH1Ash1kYlbosCDX4aAom2EALw_wcB">
-                    Spain tours & holidays</a>
-                <a class="hover:scale-101 p-5 border border-[#c42847] text-[#c42847] rounded-lg no-underline"
-                    href="https://www.booking.com/country/es.fr.html?aid=1236964;label=es-2QZit2dRhTlTPDwf5_K1zwS390061696712:pl:ta:p1:p2:ac:ap:neg:fi:tikwd-871222106295:lp9000543:li2724:dec:dm:ppccp=UmFuZG9tSVYkc2RlIyh9YTptaWLFanNKrUR748v2s04;ws=&gad_source=1&gad_campaignid=751149027&gbraid=0AAAAAD_Ls1IVVMxUPXqgMxArQGQNwuNFA&gclid=Cj0KCQiA2rTYBhDKARIsAG12UanE1SSxGsv8pKIdu5mVyysuzexK-lfWbRUnV-_3j5L1FrcavZLnomAaAizdEALw_wcB">
-                    Hôtels en Espagne</a>
-                <a class="hover:scale-101 p-5 border border-[#c42847] text-[#c42847] rounded-lg no-underline"
-                    href="https://www.wingbuddy.com/forfait/874/le-meilleur-de-lespagne-montreal?afftok=2eb973ec41aae&utm_campaign=&gad_source=1&gad_campaignid=23253767224&gbraid=0AAAAABXbej9lNOTTS_C50nPvQ9Biwavbu&gclid=Cj0KCQiA2rTYBhDKARIsAG12UalwXHToYXEXb8NRULIkc2ydQrFxQCUsTZhtbh6qO__RfhFKA__PT3caAjv3EALw_wcB">
-                    Des voyages exceptionelles</a>
-                <a class="hover:scale-101 p-5 border border-[#c42847] text-[#c42847] rounded-lg no-underline"
-                    href="https://fr.tripadvisor.ca/Attractions-g187427-Activities-Spain.html">
-                    Espagne : les meilleures choses à voir et à faire</a>
+        <main id="haut">
+            <article>
+                <h1 class="text-4xl font-playfairdisplay text-[#c42847] text-center p-4 m-4">
+                    Quelques sites incroyables pour mieux apprendre sur l'Espagne
+                </h1>
+                <div
+                    class="flex flex-col sm:flex-row sm:flex-wrap gap-3 mx-auto justify-center m-4 font-playfairdisplay max-w-300 rounded-xl p-4 m-4 text-gray-600 p-5 border-2 border-gray-200 bg-white">
+                    <a
+                        class="hover:scale-101 p-5 border border-[#c42847] text-[#c42847] rounded-lg"
+                        href="https://www.intrepidtravel.com/de/spain?gclsrc=aw.ds&gad_source=1&gad_campaignid=21441336425&gbraid=0AAAAADg3SMFYR6FNunUsCPvJe5Q_Dptas&gclid=Cj0KCQiA2rTYBhDKARIsAG12Uan0OZfngAARUkf8qrMskTihBZ4Csne2ZFB0ERhH1Ash1kYlbosCDX4aAom2EALw_wcB">
+                        Spain tours & holidays</a
+                    >
+                    <a
+                        class="hover:scale-101 p-5 border border-[#c42847] text-[#c42847] rounded-lg no-underline"
+                        href="https://www.booking.com/country/es.fr.html?aid=1236964;label=es-2QZit2dRhTlTPDwf5_K1zwS390061696712:pl:ta:p1:p2:ac:ap:neg:fi:tikwd-871222106295:lp9000543:li2724:dec:dm:ppccp=UmFuZG9tSVYkc2RlIyh9YTptaWLFanNKrUR748v2s04;ws=&gad_source=1&gad_campaignid=751149027&gbraid=0AAAAAD_Ls1IVVMxUPXqgMxArQGQNwuNFA&gclid=Cj0KCQiA2rTYBhDKARIsAG12UanE1SSxGsv8pKIdu5mVyysuzexK-lfWbRUnV-_3j5L1FrcavZLnomAaAizdEALw_wcB">
+                        Hôtels en Espagne</a
+                    >
+                    <a
+                        class="hover:scale-101 p-5 border border-[#c42847] text-[#c42847] rounded-lg no-underline"
+                        href="https://www.wingbuddy.com/forfait/874/le-meilleur-de-lespagne-montreal?afftok=2eb973ec41aae&utm_campaign=&gad_source=1&gad_campaignid=23253767224&gbraid=0AAAAABXbej9lNOTTS_C50nPvQ9Biwavbu&gclid=Cj0KCQiA2rTYBhDKARIsAG12UalwXHToYXEXb8NRULIkc2ydQrFxQCUsTZhtbh6qO__RfhFKA__PT3caAjv3EALw_wcB">
+                        Des voyages exceptionelles</a
+                    >
+                    <a
+                        class="hover:scale-101 p-5 border border-[#c42847] text-[#c42847] rounded-lg no-underline"
+                        href="https://fr.tripadvisor.ca/Attractions-g187427-Activities-Spain.html">
+                        Espagne : les meilleures choses à voir et à faire</a
+                    >
+                </div>
+            </article>
+            <article class="border-2 bg-white border-gray-200 rounded-xl m-4">
+                <div
+                    class="m-2 mb-5 max-w-[1120px] aspect-video mx-auto rounded-xl overflow-hidden border-2 border-gray-200">
+                    <iframe
+                        class="w-full h-full"
+                        width="560"
+                        height="315"
+                        src="https://www.youtube.com/embed/toagQr2iQyw?si=zOR9sF56_TY4M7pc"
+                        title="YouTube video player"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                </div>
+            </article>
 
-            </div>
-        </article>
-        <article class="border-2 bg-white border-gray-200 rounded-xl m-4">
-            <div
-                class="m-2 mb-5 max-w-[1120px] aspect-video mx-auto rounded-xl overflow-hidden border-2 border-gray-200">
-                
-            </div>
-        </article>
-
-
-
-        <article class="border-2 bg-white border-gray-200 rounded-xl m-4">
-            <div
-                class="m-2 mb-5 max-w-[1120px] aspect-video mx-auto rounded-xl overflow-hidden border-2 border-gray-200">
-                <iframe class="w-full h-full" width="560" height="315"
-                    src="https://www.youtube.com/embed/HoXN0lKDS8k?si=KahfHlWzvQ57Pdlh" title="YouTube video player"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    
-            </div>
-        </article>
-        <a class="hover:scale-103 fixed right-0 bottom-5 text-center pr-15 rounded-r-none hover:text-[#E193A3]hover:border-[#E193A3] transition duration-300 p-2 border-2 bg-[#c42847] text-white rounded-lg"
-            href="#haut">Retourner en haut <span class="inline-block animate-bounce">↑</span></a>
-    </main>
-    <footer class="bottom-0 flex items-center justify-center gap-5 p-5 w-full text-[#c42847] bg-white">
-        <h1 class="text-xl font-bold">Magasine Découvrir   ©</h1>
-        <h1>Tout droits réservés 2026</h1>
-    </footer>
-</body>
-
+            <article class="border-2 bg-white border-gray-200 rounded-xl m-4">
+                <div
+                    class="m-2 mb-5 max-w-[1120px] aspect-video mx-auto rounded-xl overflow-hidden border-2 border-gray-200">
+                    <iframe
+                        class="w-full h-full"
+                        width="560"
+                        height="315"
+                        src="https://www.youtube.com/embed/HoXN0lKDS8k?si=KahfHlWzvQ57Pdlh"
+                        title="YouTube video player"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                </div>
+            </article>
+            <a
+                class="hover:scale-103 fixed right-0 bottom-5 text-center pr-15 rounded-r-none hover:text-[#E193A3]hover:border-[#E193A3] transition duration-300 p-2 border-2 bg-[#c42847] text-white rounded-lg"
+                href="#haut"
+                >Retourner en haut <span class="inline-block animate-bounce">↑</span></a
+            >
+        </main>
+        <footer class="bottom-0 flex items-center justify-center gap-5 p-5 w-full text-[#c42847] bg-white">
+            <h1 class="text-xl font-bold">Magasine Découvrir   ©</h1>
+            <h1>Tout droits réservés 2026</h1>
+        </footer>
+    </body>
 </html>
